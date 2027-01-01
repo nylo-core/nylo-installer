@@ -1,3 +1,9 @@
+## [1.11.1] - 2027-01-01
+
+### Changed
+
+- Updated the license year to 2027
+
 ## [1.11.0] - 2026-09-23
 
 ### Added
